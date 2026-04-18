@@ -13,7 +13,7 @@
         }
     },
     "require": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^12.5"
     },
     "scripts": {
         "test": "php ./vendor/bin/phpunit --colors=always --stderr",
